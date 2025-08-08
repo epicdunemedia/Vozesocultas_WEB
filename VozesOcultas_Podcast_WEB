@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site do Peth</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000; /* preto puro */
+      color: white;
+    }
+
+    /* Barra de navegação */
+    nav {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      right: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      background: rgba(128, 128, 128, 0.6);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 15px 0;
+      z-index: 999;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff4c4c;
+    }
+
+    /* Espaçamento para o conteúdo não ficar embaixo da barra */
+    main {
+      padding-top: 120px;
+    }
+
+    /* Banner proporção 2.39:1 */
+    .banner {
+      width: 100%;
+      aspect-ratio: 2.39 / 1; /* proporção cinematográfica */
+      background: url('https://picsum.photos/1600/670') no-repeat center center;
+      background-size: cover;
+      border-bottom-left-radius: 30px; /* cantos de baixo arredondados */
+      border-bottom-right-radius: 30px;
+      overflow: hidden;
+    }
+
+    .conteudo {
+      padding: 40px 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#">Principais</a>
+    <a href="#">Notícias</a>
+    <a href="#">Casos</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <main>
+    <!-- Banner -->
+    <div class="banner"></div>
+
+    <!-- Conteúdo -->
+    <div class="conteudo">
+      <h1>Bem-vindo ao site</h1>
+      <p>Aqui vai o conteúdo da página inicial...</p>
+    </div>
+  </main>
+
+</body>
+</html>
